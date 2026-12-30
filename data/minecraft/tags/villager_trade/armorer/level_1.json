@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:common_smith/level_1",
+    "minecraft:armorer/1/emerald_copper_leggings",
+    "minecraft:armorer/1/emerald_copper_boots",
+    "minecraft:armorer/1/emerald_copper_helmet",
+    "minecraft:armorer/1/emerald_copper_chestplate"
+  ]
+}

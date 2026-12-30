@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:common_smith/level_3",
+    "minecraft:toolsmith/3/flint_emerald",
+    "minecraft:toolsmith/3/emerald_enchanted_copper_axe",
+    "minecraft:toolsmith/3/emerald_enchanted_copper_shovel",
+    "minecraft:toolsmith/3/emerald_enchanted_copper_pickaxe",
+    "minecraft:toolsmith/3/emerald_iron_hoe"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:librarian/5/emerald_candle",
+    "minecraft:librarian/5/emerald_book_and_enchanted_book"
+  ]
+}

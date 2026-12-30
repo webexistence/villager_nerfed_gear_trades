@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "#minecraft:common_smith/level_5",
+    "minecraft:armorer/5/emerald_enchanted_iron_helmet",
+    "minecraft:armorer/5/emerald_enchanted_iron_chestplate"
+  ]
+}
